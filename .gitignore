@@ -1,0 +1,5 @@
+*.vvp
+*.vcd
+*.out
+__pycache__/
+*.pyc
